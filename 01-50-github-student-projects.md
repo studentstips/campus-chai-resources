@@ -1,6 +1,6 @@
 [← All guides](README.md) · StudentsTips · Campus Chai 01
 
-# 50 GitHub projects for a first résumé
+# 50 GitHub projects for a first resume
 
 Build one small project and give a recruiter a way to inspect it.
 
@@ -66,7 +66,7 @@ Pick a task, create a repository and document the result in its README. Use fict
 
 ## Turn evidence into an application
 
-- [ ] **41 · First résumé** — Start with a blank copy of a student template and remove sections you cannot fill honestly.
+- [ ] **41 · First resume** — Start with a blank copy of a student template and remove sections you cannot fill honestly.
 - [ ] **42 · Project heading** — Give the name, date, role and a short link to the strongest proof.
 - [ ] **43 · Action bullet** — Finish “Built ___ for ___ using ___” with facts from the repository.
 - [ ] **44 · Result bullet** — Describe a verified behaviour, such as detecting repeated IDs, when impact was never measured.
